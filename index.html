@@ -272,6 +272,8 @@ body {
 <!-- Λίστα καταστήματος: προϊόντα εκτός site με τιμή καταλόγου του προμηθευτή -->
 <script src="katastima.js?v=2026-12-15b"></script>
 <script src="rrp.js?v=2026-12-15b"></script>
+<!-- Φωτογραφίες της λίστας καταστήματος, από το manage-orders -->
+<script src="eikones.js?v=2026-12-15c"></script>
 <script>
 'use strict';
 
@@ -614,6 +616,8 @@ function storeSearch(words) {
   }
   return out;
 }
+// Φωτογραφία από το manage-orders, αντιγραμμένη στη σελίδα (το manage-orders θέλει κωδικό)
+function storeImg(st) { const id = (window.SB_EIKONES || {})[st.ean]; return id ? 'eikones/' + id + '.webp' : ''; }
 function showStoreItem(st) {
   // [όνομα, κωδικός, τιμή, πηγή, ημερομηνία λίστας, αρχική τιμή ή 0, k = τιμή καταλόγου / s = τιμή καταστήματος,
   //  p = η αρχική είναι η προτεινόμενη λιανική]
@@ -625,7 +629,7 @@ function showStoreItem(st) {
   const hasEan = !String(st.ean).startsWith('#');
   setOut(h('div', { class: 'storebanner' }, 'ΤΙΜΗ ΚΑΤΑΣΤΗΜΑΤΟΣ · το προϊόν δεν είναι στο site'),
     h('div', { class: 'card product store' },
-    h('div', { class: 'img' }, h('span', {}, 'Χωρίς φωτογραφία')),
+    h('div', { class: 'img' }, storeImg(st) ? h('img', { src: storeImg(st), alt: '' }) : h('span', {}, 'Χωρίς φωτογραφία')),
     h('div', {},
       h('h1', { class: 'name' }, name),
       h('div', { class: 'meta' },
@@ -678,7 +682,7 @@ function showList(items, title, my, store) {
     }),
     store.length ? h('h4', {}, items.length ? 'Μόνο στο κατάστημα, δεν είναι στο site' : 'Δεν είναι στο site, μόνο στο κατάστημα') : null,
     store.map(st => h('button', { type: 'button', class: 'row store', onclick: () => { if (my === seq) { ++seq; showStoreItem(st); } } },
-      h('div', { class: 'ph' }),
+      storeImg(st) ? h('img', { src: storeImg(st), alt: '' }) : h('div', { class: 'ph' }),
       h('div', {},
         h('div', { class: 't' }, st.row[0]),
         h('div', { class: 'k' }, h('span', { class: 'tag' }, 'ΚΑΤΑΣΤΗΜΑ'), (st.row[1] || '-'))),
