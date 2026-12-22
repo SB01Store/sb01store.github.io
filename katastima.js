@@ -1,7 +1,7 @@
 // Προϊόντα που ΔΕΝ είναι στο site: EAN -> [όνομα, κωδικός, τιμή, πηγή, ημερομηνία, αρχική τιμή ή 0,
 // k = τιμή καταλόγου του προμηθευτή, s = τιμή καταστήματος, p = η αρχική είναι προτεινόμενη λιανική].
 // Δεν ενημερώνεται μόνη της.
-// Φτιάχτηκε από systems/dashboard/build_katastima.py, 1752 προϊόντα.
+// Φτιάχτηκε από systems/dashboard/build_katastima.py, 1755 προϊόντα.
 window.SB_KATASTIMA = {
 "#1001000245":["BIBS κωδικός 1001000245", "1001000245", 6.45, "BIBS", "2026-12-22", 0, "s", ""],
 "#1001000260":["BIBS κωδικός 1001000260", "1001000260", 6.45, "BIBS", "2026-12-22", 0, "s", ""],
@@ -632,7 +632,7 @@ window.SB_KATASTIMA = {
 "3800166113418":["Lorelli SILICONE RATTLE-TEETHER NATURAL FRESH GREEN", "10210840004", 2.99, "Lorelli", "2026-12-22", 0, "s", ""],
 "3800166113456":["Lorelli SILICONE TEETHER WITH BEECH RABIT NAT FRESH GREEN", "10210850004", 5.89, "Lorelli", "2026-12-22", 0, "s", ""],
 "3800166113494":["Lorelli SILICONE TEETHER OCTOPUS NATURAL FRESH GREEN", "10210860004", 2.09, "Lorelli", "2026-12-22", 0, "s", ""],
-"3800166113548":["Lorelli SILICONE PACIFIER HOLDER NATURAL YELLOW", "10220800001", 3.86, "Lorelli", "2026-12-22", 4.0, "s", ""],
+"3800166113548":["Lorelli SILICONE PACIFIER HOLDER NATURAL YELLOW", "10220800001", 3.9, "Lorelli", "2026-12-22", 4.0, "s", ""],
 "3800166113623":["Lorelli SILICONE + BEECH TEETHER RUDDER NATURAL", "10210900001", 4.0, "Lorelli", "2026-12-22", 4.99, "s", ""],
 "3800166113715":["Lorelli Silicone Teether Ring Natural Deep Pink", "10210920002", 1.99, "Lorelli", "2026-12-22", 0, "s", ""],
 "3800166113722":["Lorelli Silicone Teether Ring Natural Grey", "10210920003", 1.99, "Lorelli", "2026-12-22", 0, "s", ""],
@@ -653,7 +653,7 @@ window.SB_KATASTIMA = {
 "3800166115696":["Lorelli Pacifier With Cover My Friend 2Pcs Mellow Rose", "10220710005", 2.99, "Lorelli", "2026-12-22", 0, "s", ""],
 "3800166115702":["Lorelli Pacifier With Cover My Friend 2Pcs Iceberg Green", "10220710006", 2.99, "Lorelli", "2026-12-22", 0, "s", ""],
 "3800166116044":["Lorelli WATER FILLED TEETHER 3PCS ICEBERG GREEN/CAMEO BLUE", "10210380004", 3.0, "Lorelli", "2026-12-22", 3.2, "s", ""],
-"3800166116334":["Lorelli Double Electric Breastpump Daily Comfort Pink&Blac", "10220590004", 42.89, "Lorelli", "2026-12-22", 59.99, "s", ""],
+"3800166116334":["Lorelli Double Electric Breastpump Daily Comfort Pink&Blac", "10220590004", 42.88, "Lorelli", "2026-12-22", 59.99, "s", ""],
 "3800166116341":["Lorelli Electric Breast Pump Daily Comfort Pink&Black  Wit", "10220580004", 51.99, "Lorelli", "2026-12-22", 0, "k", ""],
 "3800166116396":["Lorelli Car Seat Rodeo Green&Grey 40-150Cm Isofix, 360", "10071982513", 125.0, "Lorelli", "2026-12-22", 149.99, "s", ""],
 "3800166116754":["Lorelli Baby Cot Carina 1 Layer Grey Stars", "10080662416", 52.99, "Lorelli", "2026-12-22", 58.99, "s", ""],
@@ -1087,6 +1087,9 @@ window.SB_KATASTIMA = {
 "3800171224956":["Kikkaboo Εκπαιδευτικό κύπελλο με στόμιο σιλικόνης 240ml Sleepy Sheep", "31302030108", 4.9, "Kikkaboo", "2026-12-22", 0, "k", ""],
 "3800171227087":["Kikkaboo Σετ προίκας για λίκνο 5 τεμ. Secret Garden Beige", "41101050074", 31.9, "Kikkaboo", "2026-12-22", 0, "k", ""],
 "3800171227094":["Kikkaboo Σετ προίκας για λίκνο 5 τεμ. Secret Garden Green", "41101050075", 31.9, "Kikkaboo", "2026-12-22", 0, "k", ""],
+"3800171227261":["Kikkaboo Αναδιπλούμενο καρεκλάκι φαγητού 3σε1 Haze", "3800171227261", 59.9, "manage-orders", "2026-12-22", 0, "s", ""],
+"3800171227278":["Kikkaboo Αναδιπλούμενο καρεκλάκι φαγητού 3σε1 Haze", "3800171227278", 59.9, "manage-orders", "2026-12-22", 0, "s", ""],
+"3800171227285":["Kikkaboo Αναδιπλούμενο καρεκλάκι φαγητού 3σε1 Haze", "3800171227285", 59.9, "manage-orders", "2026-12-22", 0, "s", ""],
 "3800611060779":["Lorelli MATRESS PROTECTOR 60/120", "2007004", 8.99, "Lorelli", "2026-12-22", 0, "k", ""],
 "3800611060786":["Lorelli Matress Protector 70/140", "2007005", 9.99, "Lorelli", "2026-12-22", 0, "k", ""],
 "3801001031379":["Kikkaboo Autofolding pushchair Lauren Light Grey", "31001030137", 139.9, "Kikkaboo", "2026-12-22", 0, "k", ""],
@@ -1308,8 +1311,8 @@ window.SB_KATASTIMA = {
 "4891321280518":["Alpintec Small Filter (350-500ml)", "SL-3573", 4.1, "Alpintec", "2026-12-22", 0, "k", ""],
 "4891321282215":["Alpintec Παγούρι Tritan Trek 650ml Black", "T-750BL", 7.56, "Alpintec", "2026-12-22", 10.8, "s", ""],
 "4891321282772":["Alpintec Παγούρι Tritan Alpintec Bicolour 500ml Orange/Purple", "G-500ORPE", 11.34, "Alpintec", "2026-12-22", 11.4, "s", ""],
-"4891321283502":["Alpintec Παγούρι Tritan Quest 1000ml Orange", "Q-1000-OR", 12.39, "Alpintec", "2026-12-22", 13.4, "s", ""],
-"4891321283793":["Alpintec Παγούρι Alpintec Mood 500ml Pale Pink Flower", "F-500FL-FLW", 11.36, "Alpintec", "2026-12-22", 12.0, "s", ""],
+"4891321283502":["Alpintec Παγούρι Tritan Quest 1000ml Orange", "Q-1000-OR", 12.46, "Alpintec", "2026-12-22", 13.4, "s", ""],
+"4891321283793":["Alpintec Παγούρι Alpintec Mood 500ml Pale Pink Flower", "F-500FL-FLW", 11.79, "Alpintec", "2026-12-22", 12.0, "s", ""],
 "4891321284455":["Alpintec Tritan Παγούρι Kids Activities 500ml Dark Blue Space Animal", "D-500DB-SPAN", 13.4, "Alpintec", "2026-12-22", 0, "k", ""],
 "4891321284462":["Alpintec Tritan Παγούρι Kids Activities 500ml Agua Sea Animal", "D-500AG-SAN", 13.4, "Alpintec", "2026-12-22", 0, "k", ""],
 "4891321284479":["Alpintec Tritan Παγούρι Kids Activities 500ml Vitality Green Forest Animals", "D-500VG-FAN", 13.4, "Alpintec", "2026-12-22", 0, "k", ""],
